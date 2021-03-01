@@ -36,9 +36,11 @@ The most successful story of sentimental analysis is its use by investment commu
 
 
 
-**Architectural Flow:**
+2. **Architectural Flow:**
 
 
+
+3. **Implementation**
 
 
 
