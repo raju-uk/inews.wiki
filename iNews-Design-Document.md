@@ -42,6 +42,8 @@ The most successful story of sentimental analysis is its use by investment commu
 
 3. **Implementation**
 
+The following is ongoing high level flow diagram. It is ongoing as it is likely to change based on understanding while working on the project.
+![flowdiagram](https://github.com/raju-uk/inews/blob/main/hlflow.png)
    a) Webscraping with Python:
 
 
