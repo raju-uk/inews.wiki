@@ -42,6 +42,9 @@ The most successful story of sentimental analysis is its use by investment commu
 
 3. **Implementation**
 
+   a) Webscraping with Python:
+
+
 Flow Diagram:
 
 
