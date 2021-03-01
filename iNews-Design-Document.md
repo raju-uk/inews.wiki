@@ -3,7 +3,7 @@
 With the advent of the web and its consumption by a wider population with smart devices, made inroads to the constant consumption of news. However, the news coming out of media has both positive and negative impact on the society depending on what type of consumer you are.
 
 
-At the same time, rapid growth in technologies while rapid reduction of computer resources allowed the complex machine learning algorithms to predict and help the society in many ways and in many sectors. For example, it’s not long-ago people gave less value to weather predictions by weatherman and now almost accurate predictions by minute, hour having impact on the lives; predicting and guiding traffic helps to ease congestion on the road, and recent faster development of COVID vaccine which normally takes years before it is used now done in months. 
+At the same time, rapid growth in technologies and price reduction of computer resources allowed the complex machine learning algorithms to predict and help the society in many ways and in many sectors. For example, it’s not long-ago people gave less value to weather predictions by weatherman and now almost accurate predictions by minute, hour having impact on the lives; predicting and guiding traffic helps to ease congestion on the road, and recent faster development of COVID vaccine which normally takes years before it is used now done in months. 
 
 The purpose of this application is to leverage the power of machine learning algorithms and apply those on the news to gauge positive or negative sentiment analysis. 
 
