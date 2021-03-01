@@ -33,12 +33,16 @@ The most successful story of sentimental analysis is its use by investment commu
 •	Create titles based on the article and category (Prophetnet)
 •	Generate sentiment either positive and negative (T5)
 
-
-
+The detailed explanation of the process is covered under section 3.
 
 2. **Architectural Flow:**
 
-
+Main Software Components:
+The full software components are included as part of project requirements.txt. This is to highlight main packages and what they are usedfor
+1. Python 3.6
+2. Flask (for web testing)
+3. Prophetnet [Seq-to-Seq training model] ( https://arxiv.org/abs/2001.04063). To train and create headlines / titles.
+4. T5 Sentiment Span ( https://ai.googleblog.com/2020/02/exploring-transfer-learning-with-t5.html) [Text to Text Transformer]
 
 3. **Implementation**
 
@@ -50,5 +54,12 @@ The following is ongoing high level flow diagram. It is ongoing as it is likely 
 Flow Diagram:
 
 
+
+**References**
+While creating this project, lot of online resources were used.
+
+1) Exploring Transfer learning with T5: the text to text transfer transformer (https://ai.googleblog.com/2020/02/exploring-transfer-learning-with-t5.html)
+2) ProphetNet - Predicting Future N-gram for sequence to sequence pre-training (https://arxiv.org/abs/2001.04063)
+3) Online tutorials on applying sentiment analysis on financial markets (Links will be shared where a source code or an idea was used in implementing this application)
 
 
